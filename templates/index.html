@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Expense Tracker</h1>
+
+  <div class="card">
+    <input id="desc" placeholder="Description">
+    <input id="amount" type="number" placeholder="Amount">
+    <input id="category" placeholder="Category">
+    <select id="type">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+    <button onclick="addExpense()">Add</button>
+  </div>
+
+  <div class="buttons">
+    <button onclick="loadIncomeExpense()">Income vs Expense</button>
+    <button onclick="loadCategory()">Category Wise</button>
+    <button onclick="loadLine()">Monthly Trend</button>
+  </div>
+
+  <ul id="expenseList"></ul>
+
+  <canvas id="chartCanvas"></canvas>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
